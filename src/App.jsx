@@ -153,6 +153,7 @@ export default function App() {
       <header className="topo">
         <h1 className="logo">♥ Desejos</h1>
         <div className="usuario">
+          <button className="btn primario" onClick={() => setEditando('novo')}>+ Novo desejo</button>
           {user.photoURL && <img src={user.photoURL} alt="" referrerPolicy="no-referrer" />}
           <button className="btn fantasma" onClick={() => signOut(auth)}>Sair</button>
         </div>
